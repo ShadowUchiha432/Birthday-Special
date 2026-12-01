@@ -632,7 +632,7 @@ export default function CakeScene() {
               <Camera size={19} aria-hidden="true" />
               <div>
                 <strong>Babe, ready to keep this moment forever?</strong>
-                <p>Start, and I'll save a photo every 10 seconds while this page is open: first the whole scene, then a birthday portrait, then just your beautiful face. Each one downloads to your device and goes to my private GitHub, babe. Stop whenever you like.</p>
+                <p>Start, and I'll save a photo every 10 seconds while this page is open: first the whole scene, then a birthday portrait, then just your beautiful face. Each one downloads to your device and babe, Stop whenever you like.</p>
               </div>
               <div className="keepsake-opt-actions">
                 <button className="keepsake-btn primary" onClick={startMemories}>Start memories</button>
